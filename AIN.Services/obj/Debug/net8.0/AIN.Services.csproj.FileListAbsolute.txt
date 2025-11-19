@@ -1,0 +1,12 @@
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\bin\Debug\net8.0\AIN.Services.deps.json
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\bin\Debug\net8.0\AIN.Services.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\bin\Debug\net8.0\AIN.Services.pdb
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\obj\Debug\net8.0\AIN.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\obj\Debug\net8.0\AIN.Services.AssemblyInfoInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\obj\Debug\net8.0\AIN.Services.AssemblyInfo.cs
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\obj\Debug\net8.0\AIN.Services.csproj.CoreCompileInputs.cache
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\obj\Debug\net8.0\AIN.Services.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\obj\Debug\net8.0\refint\AIN.Services.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\obj\Debug\net8.0\AIN.Services.pdb
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\obj\Debug\net8.0\ref\AIN.Services.dll
+C:\Users\Pc.Shop\Desktop\AIN\AIN\AIN.Services\obj\Debug\net8.0\AIN.Services.sourcelink.json

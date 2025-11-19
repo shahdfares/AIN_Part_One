@@ -1,0 +1,112 @@
+[
+    {
+        "Name": "Intrusion",
+        "CategoryId": "0cb3c122-30b5-469a-71a2-08de26429414"
+    },
+
+    {
+        "Name": "Fight",
+        "CategoryId": "0cb3c122-30b5-469a-71a2-08de26429414"
+    },
+
+    {
+        "Name": "Vandalism",
+        "CategoryId": "0cb3c122-30b5-469a-71a2-08de26429414"
+    },
+
+    {
+        "Name": "Theft",
+        "CategoryId": "0cb3c122-30b5-469a-71a2-08de26429414"
+    },
+
+    {
+        "Name": "Car Accident",
+        "CategoryId": "c2df80b9-bc92-4145-71a3-08de26429414"
+    },
+
+    {
+        "Name": "Garbage",
+        "CategoryId": "c2df80b9-bc92-4145-71a3-08de26429414"
+    },
+
+    {
+        "Name": "Pothole",
+        "CategoryId": "c2df80b9-bc92-4145-71a3-08de26429414"
+    },
+
+    {
+        "Name": "Damaged Road",
+        "CategoryId": "c2df80b9-bc92-4145-71a3-08de26429414"
+    },
+
+    {
+        "Name": "Traffic Jam",
+        "CategoryId": "c2df80b9-bc92-4145-71a3-08de26429414"
+    },
+
+    {
+        "Name": "Fire",
+        "CategoryId": "2dcbbbc5-966a-469d-71a4-08de26429414"
+    },
+
+    {
+        "Name": "Gas Leak",
+        "CategoryId": "2dcbbbc5-966a-469d-71a4-08de26429414"
+    },
+
+    {
+        "Name": "Electrical",
+        "CategoryId": "2dcbbbc5-966a-469d-71a4-08de26429414"
+    },
+
+    {
+        "Name": "Water Leakage",
+        "CategoryId": "343ef082-eb31-4b07-71a5-08de26429414"
+    },
+
+    {
+        "Name": "Power Outage",
+        "CategoryId": "343ef082-eb31-4b07-71a5-08de26429414"
+    },
+
+    {
+        "Name": "Broken Light Pole",
+        "CategoryId": "343ef082-eb31-4b07-71a5-08de26429414"
+    },
+
+    {
+        "Name": "Sewer Blockage",
+        "CategoryId": "343ef082-eb31-4b07-71a5-08de26429414"
+    },
+
+    {
+        "Name": "Injury",
+        "CategoryId": "f03740f7-48a4-4541-71a6-08de26429414"
+    },
+
+    {
+        "Name": "Fainting",
+        "CategoryId": "f03740f7-48a4-4541-71a6-08de26429414"
+    },
+
+    {
+        "Name": "Heart Attack",
+        "CategoryId": "f03740f7-48a4-4541-71a6-08de26429414"
+    },
+
+    {
+        "Name": "Stroke",
+        "CategoryId": "f03740f7-48a4-4541-71a6-08de26429414"
+    },
+
+    {
+        "Name": "Bleeding",
+        "CategoryId": "f03740f7-48a4-4541-71a6-08de26429414"
+    },
+
+    {
+        "Name": "Other",
+        "CategoryId": "44d53f38-a59c-4f30-71a7-08de26429414"
+    }
+
+]
